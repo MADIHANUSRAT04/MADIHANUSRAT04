@@ -21,7 +21,7 @@ A deal tracking app with Admin and User roles, 15 REST endpoints, JWT security, 
 A customer storefront and an admin panel on a Node.js and Express backend, with Stripe Checkout payments and Cloudinary image uploads.
 
 **[Helmet Violation Detection System](https://github.com/MADIHANUSRAT04/helmet-violation-detection)** (Python, YOLO, PaddleOCR)
-A team project that detects riders without helmets and reads number plates. I built the Tkinter app that runs it on images and video.
+A team project that detects riders without helmets and reads number plates with YOLO and PaddleOCR.
 
 ## Contact
 
